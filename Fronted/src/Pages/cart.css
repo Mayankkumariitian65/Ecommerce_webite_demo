@@ -1,0 +1,144 @@
+
+.cart-page {
+  padding: 40px 7%;
+  min-height: 75vh;
+  background: #fff;
+}
+
+.cart-page h1 {
+  color: #17231c;
+}
+
+.cart-subtitle {
+  color: #647067;
+  margin: 8px 0 30px;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid #e5eee6;
+}
+
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.cart-info p {
+  color: #15803d;
+  margin: 8px 0;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.quantity-control button {
+  border: 1px solid #d1d5db;
+  background: white;
+  padding: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.quantity-control button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.cart-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 18px;
+}
+
+.remove-btn {
+  border: none;
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cart-summary {
+  padding: 25px;
+  background: #f7faf7;
+  border-radius: 12px;
+  height: fit-content;
+}
+
+.cart-summary h2 {
+  margin-bottom: 22px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0;
+}
+
+.total-row {
+  font-size: 19px;
+  color: #15803d;
+}
+
+.checkout-btn,
+.empty-cart a {
+  display: block;
+  text-align: center;
+  background: #15803d;
+  color: white;
+  padding: 13px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.empty-cart svg {
+  color: #15803d;
+}
+
+.empty-cart p {
+  color: #647067;
+  margin: 12px 0;
+}
+
+.empty-cart a {
+  max-width: 180px;
+  margin: 20px auto;
+}
+
+@media (max-width: 768px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-item img {
+    width: 75px;
+    height: 75px;
+  }
+}

@@ -1,0 +1,11 @@
+.env
+.env.*
+**/.env
+**/.env.*
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-ssr/
+*.log
+npm-debug.log*

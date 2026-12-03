@@ -1,0 +1,43 @@
+
+.checkout-page {
+  padding: 40px 7%;
+  min-height: 75vh;
+}
+
+.checkout-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.checkout-item img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.checkout-item p {
+  margin: 8px 0;
+  color: #647067;
+}
+
+.checkout-page h2 {
+  margin: 25px 0;
+  color: #15803d;
+}
+
+.checkout-page button {
+  padding: 13px 25px;
+  background: #15803d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.checkout-page button:disabled {
+  opacity: 0.6;
+}
